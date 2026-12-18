@@ -1,12 +1,12 @@
 # Release OCI layers for awesome-os/capability-registry (data-only, SHA-256 pinned)
-# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t3583e07a.d252e317.d14128b5.0
-abi=3583e07a
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t4896316a.d252e317.d14128b5.0
+abi=4896316a
 signature=d252e317
 impl=d14128b5
-version=0.0.0-t3583e07a.d252e317.d14128b5.0
-release=https://github.com/awesome-os/capability-registry/releases/download/v0.0.0-t3583e07a.d252e317.d14128b5.0
-source_commit=a8858a08475adc5624b8cf718f1c13dd14c6bcc4
-win32_x86_64=a51429c147c54fea614d2e1a536c7edd5923ed73380e03fad66b8fa153787ba0
-linux_x86_64=a51429c147c54fea614d2e1a536c7edd5923ed73380e03fad66b8fa153787ba0
-linux_aarch64=a51429c147c54fea614d2e1a536c7edd5923ed73380e03fad66b8fa153787ba0
-darwin_arm64=a51429c147c54fea614d2e1a536c7edd5923ed73380e03fad66b8fa153787ba0
+version=0.0.0-t4896316a.d252e317.d14128b5.0
+release=https://github.com/awesome-os/capability-registry/releases/download/v0.0.0-t4896316a.d252e317.d14128b5.0
+source_commit=5ca8783055bbcbda3f926b49920996d32fd1075d
+win32_x86_64=973490ba6dc5f3329775a5e7c74062a7242fd9b92d352830dd1fcb2319d1489b
+linux_x86_64=973490ba6dc5f3329775a5e7c74062a7242fd9b92d352830dd1fcb2319d1489b
+linux_aarch64=973490ba6dc5f3329775a5e7c74062a7242fd9b92d352830dd1fcb2319d1489b
+darwin_arm64=973490ba6dc5f3329775a5e7c74062a7242fd9b92d352830dd1fcb2319d1489b
