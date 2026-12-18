@@ -76,19 +76,27 @@ function render() {
   const tier = document.getElementById('tier').value;
   const arch = document.getElementById('arch').value;
   const items = (DATA.capabilities || []).filter((c) => {
+    const cArch = c.arch || c.architecture || '';
+    const cRepo = c.repository || (c.repo ? 'https://github.com/' + c.repo : '#');
     if (tier && c.tier !== tier) return false;
-    if (arch && c.architecture !== arch) return false;
-    if (q && !(c.name + ' ' + c.id + ' ' + (c.description || '')).toLowerCase().includes(q)) return false;
+    if (arch && cArch !== arch) return false;
+    if (q && !(c.name + ' ' + c.id + ' ' + c.tier + ' ' + cArch + ' ' + cRepo + ' ' + (c.description || '')).toLowerCase().includes(q)) return false;
     return true;
   });
   document.getElementById('count').textContent = 'Found ' + items.length + ' capabilities across ' + (DATA.tiers || []).length + ' tiers.';
-  document.getElementById('rows').innerHTML = items.map((c) =>
-    '<tr><td><a class="cap" href="https://github.com/' + esc(c.repo) + '" target="_blank">' + esc(c.name) + '</a></td>' +
-    '<td class="mono">' + esc(c.version) + '</td>' +
-    '<td class="mono">' + esc(c.tier) + '</td>' +
-    '<td class="mono">' + esc(c.architecture) + '</td>' +
-    '<td class="mono">' + esc(c.updatedAt || '2026-12-18') + '</td></tr>'
-  ).join('');
+  document.getElementById('rows').innerHTML = items.length
+    ? items.map((c) => {
+        const href = c.repository || (c.repo ? 'https://github.com/' + c.repo : '#');
+        const cArch = c.arch || c.architecture || 'x86_64';
+        const cUpd = (c.updated || c.updatedAt || '2026-12-18').slice(0, 10);
+        return '<tr><td><a class="cap" href="' + esc(href) + '" target="_blank">' + esc(c.name) + '</a>' +
+          (c.description ? '<div style="font-size:11.5px;color:#94a3b8;margin-top:2px">' + esc(c.description) + '</div>' : '') + '</td>' +
+          '<td class="mono">' + esc(c.version) + '</td>' +
+          '<td class="mono">' + esc(c.tier) + '</td>' +
+          '<td class="mono">' + esc(cArch) + '</td>' +
+          '<td class="mono">' + esc(cUpd) + '</td></tr>';
+      }).join('')
+    : '<tr><td colspan="5" style="text-align:center;color:#94a3b8;padding:24px">No matching capabilities found.</td></tr>';
 }
 fetch('./capabilities-index.json').then((r) => r.json()).then((d) => {
   DATA = d;
@@ -139,12 +147,14 @@ const mirrorsHtml = `<!doctype html>
 <script>
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 fetch('./capabilities-index.json').then((r) => r.json()).then((d) => {
-  document.getElementById('mrows').innerHTML = (d.mirrors || []).map((m) =>
-    '<tr><td><a href="' + esc(m.url) + '" target="_blank">' + esc(m.name) + '</a></td>' +
-    '<td>' + esc(m.region || 'global') + '</td>' +
-    '<td>' + esc(m.checks || '10 / 10 synced') + '</td>' +
-    '<td><span class="healthy">' + esc(m.status || 'HEALTHY') + '</span></td></tr>'
-  ).join('');
+  document.getElementById('mrows').innerHTML = (d.mirrors || []).map((m) => {
+    const href = m.endpoint || m.url || 'https://github.com/awesome-os';
+    const checks = m.checks || ((m.syncedCount ?? 10) + ' / ' + (m.totalCount ?? 10) + ' synced');
+    return '<tr><td><a href="' + esc(href) + '" target="_blank">' + esc(m.name) + '</a><div style="font-size:11.5px;color:#94a3b8;margin-top:2px">' + esc(href) + '</div></td>' +
+      '<td>' + esc(m.region || 'Global (GitHub CDN)') + '</td>' +
+      '<td>' + esc(checks) + '</td>' +
+      '<td><span class="healthy">' + esc(m.status || 'HEALTHY') + '</span></td></tr>';
+  }).join('');
 });
 </script>
 </body>

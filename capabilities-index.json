@@ -515,59 +515,15 @@
   ],
   "mirrors": [
     {
-      "id": "eu-central-fra",
-      "name": "Frankfurt OCI-CAS Primary",
-      "region": "EU-Central (DE)",
-      "endpoint": "https://fra.mirrors.awesome-os.dev",
+      "id": "github-releases-primary",
+      "name": "GitHub Releases Primary (awesome-os)",
+      "region": "Global (GitHub CDN)",
+      "endpoint": "https://github.com/awesome-os",
       "syncedCount": 10,
       "totalCount": 10,
       "status": "HEALTHY",
-      "latencyMs": 14,
-      "lastSync": "2026-12-18T06:42:00Z"
-    },
-    {
-      "id": "us-east-iad",
-      "name": "Ashburn OCI-CAS Edge",
-      "region": "US-East (US)",
-      "endpoint": "https://iad.mirrors.awesome-os.dev",
-      "syncedCount": 10,
-      "totalCount": 10,
-      "status": "HEALTHY",
-      "latencyMs": 22,
-      "lastSync": "2026-12-18T06:43:10Z"
-    },
-    {
-      "id": "us-west-sjc",
-      "name": "San Jose OCI-CAS Edge",
-      "region": "US-West (US)",
-      "endpoint": "https://sjc.mirrors.awesome-os.dev",
-      "syncedCount": 10,
-      "totalCount": 10,
-      "status": "HEALTHY",
-      "latencyMs": 28,
-      "lastSync": "2026-12-18T06:43:45Z"
-    },
-    {
-      "id": "ap-northeast-tyo",
-      "name": "Tokyo OCI-CAS Edge",
-      "region": "AP-Northeast (JP)",
-      "endpoint": "https://tyo.mirrors.awesome-os.dev",
-      "syncedCount": 10,
-      "totalCount": 10,
-      "status": "HEALTHY",
-      "latencyMs": 35,
-      "lastSync": "2026-12-18T06:44:05Z"
-    },
-    {
-      "id": "ap-southeast-sin",
-      "name": "Singapore OCI-CAS Edge",
-      "region": "AP-Southeast (SG)",
-      "endpoint": "https://sin.mirrors.awesome-os.dev",
-      "syncedCount": 10,
-      "totalCount": 10,
-      "status": "HEALTHY",
-      "latencyMs": 31,
-      "lastSync": "2026-12-18T06:44:12Z"
+      "latencyMs": 18,
+      "lastSync": "2026-12-18T14:30:00Z"
     }
   ]
 }
