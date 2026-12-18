@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T06:45:00Z",
+  "tiers": [
+    "awesome-core",
+    "awesome-core-v3",
+    "awesome-core-v4",
+    "awesome-core-znver4",
+    "awesome-embedded-aarch64",
+    "awesome-embedded-riscv64",
+    "awesome-wasi"
+  ],
+  "architectures": [
+    "x86_64",
+    "x86_64_v3",
+    "x86_64_v4",
+    "znver4",
+    "aarch64",
+    "riscv64",
+    "wasm32-wasi"
+  ],
+  "capabilities": [
+    {
+      "id": "io.github.awesome-os.buildchain",
+      "name": "buildchain",
+      "version": "0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Isolated Clang+LLD cross-compilation toolchain and Awesome-OS Native Capability provider.",
+      "repository": "https://github.com/awesome-os/buildchain",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:00:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.buildchain",
+      "name": "buildchain",
+      "version": "0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Isolated Clang+LLD cross-compilation toolchain optimized for x86_64-v3 (AVX2/FMA).",
+      "repository": "https://github.com/awesome-os/buildchain",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:00:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.buildchain",
+      "name": "buildchain",
+      "version": "0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "tier": "awesome-core-znver4",
+      "arch": "znver4",
+      "description": "Isolated Clang+LLD cross-compilation toolchain tuned for AMD Zen 4 (AVX-512).",
+      "repository": "https://github.com/awesome-os/buildchain",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:00:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.ttfx-bootloader",
+      "name": "ttfx-bootloader",
+      "version": "0.0.0-t867ba3d5.672d7d3d.3d52253e.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "UEFI GOP graphical bootloader and TTFX continuity splash capability for Compositor Osmium.",
+      "repository": "https://github.com/awesome-os/ttfx-bootloader",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:10:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.ttfx-bootloader",
+      "name": "ttfx-bootloader",
+      "version": "0.0.0-t867ba3d5.672d7d3d.3d52253e.0",
+      "tier": "awesome-embedded-aarch64",
+      "arch": "aarch64",
+      "description": "UEFI GOP graphical bootloader and TTFX continuity splash capability for AArch64 targets.",
+      "repository": "https://github.com/awesome-os/ttfx-bootloader",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:10:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.kernel-linux",
+      "name": "kernel-linux",
+      "version": "0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Mainline & LTS Linux kernel capability with EFISTUB, DRM/KMS, io_uring, overlayfs, and VirtIO.",
+      "repository": "https://github.com/awesome-os/kernel-linux",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T06:15:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.kernel-linux",
+      "name": "kernel-linux",
+      "version": "0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "tier": "awesome-core-v4",
+      "arch": "x86_64_v4",
+      "description": "Mainline & LTS Linux kernel capability compiled for x86_64-v4 microarchitecture.",
+      "repository": "https://github.com/awesome-os/kernel-linux",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T06:15:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.kernel-linux",
+      "name": "kernel-linux",
+      "version": "0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "tier": "awesome-embedded-riscv64",
+      "arch": "riscv64",
+      "description": "Mainline & LTS Linux kernel capability built for RISC-V 64-bit embedded boards.",
+      "repository": "https://github.com/awesome-os/kernel-linux",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T06:15:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.distro",
+      "name": "distro",
+      "version": "0.0.0-t5a7ca5e8.c7dc4838.4ff4a281.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Bootable, installable Linux-kernel Awesome-OS distribution assembling OCI-CAS capabilities and Live ISO.",
+      "repository": "https://github.com/awesome-os/distro",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:20:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.distro",
+      "name": "distro",
+      "version": "0.0.0-t5a7ca5e8.c7dc4838.4ff4a281.0",
+      "tier": "awesome-core-znver4",
+      "arch": "znver4",
+      "description": "Bootable Awesome-OS distribution image tuned for AMD Zen 4 workstations.",
+      "repository": "https://github.com/awesome-os/distro",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:20:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.capability-registry",
+      "name": "capability-registry",
+      "version": "0.0.0-t1c9e4b20.7a3f0d18.4e2a9c61.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Awesome-OS Capability Registry search UI, JSON API, and mirror synchronization health service.",
+      "repository": "https://github.com/awesome-os/capability-registry",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:30:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.capability-registry",
+      "name": "capability-registry",
+      "version": "0.0.0-t1c9e4b20.7a3f0d18.4e2a9c61.0",
+      "tier": "awesome-wasi",
+      "arch": "wasm32-wasi",
+      "description": "Portable WASI edge build of the Awesome-OS Capability Registry index & search capability.",
+      "repository": "https://github.com/awesome-os/capability-registry",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:30:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.capability-redirector",
+      "name": "capability-redirector",
+      "version": "0.0.0-t4b81f20c.9d14e6a3.2c70b519.0",
+      "tier": "awesome-core-v4",
+      "arch": "x86_64_v4",
+      "description": "Geo-aware OCI-CAS capability mirror redirector and digest-verified download broker.",
+      "repository": "https://github.com/awesome-os/capability-redirector",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:35:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.capability-redirector",
+      "name": "capability-redirector",
+      "version": "0.0.0-t4b81f20c.9d14e6a3.2c70b519.0",
+      "tier": "awesome-wasi",
+      "arch": "wasm32-wasi",
+      "description": "Zero-cold-start WASI edge redirector routing capability fetches to nearest healthy mirrors.",
+      "repository": "https://github.com/awesome-os/capability-redirector",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-18T06:35:00Z"
+    }
+  ],
+  "mirrors": [
+    {
+      "id": "eu-central-fra",
+      "name": "Frankfurt OCI-CAS Primary",
+      "region": "EU-Central (DE)",
+      "endpoint": "https://fra.mirrors.awesome-os.dev",
+      "syncedCount": 10,
+      "totalCount": 10,
+      "status": "HEALTHY",
+      "latencyMs": 14,
+      "lastSync": "2026-12-18T06:42:00Z"
+    },
+    {
+      "id": "us-east-iad",
+      "name": "Ashburn OCI-CAS Edge",
+      "region": "US-East (US)",
+      "endpoint": "https://iad.mirrors.awesome-os.dev",
+      "syncedCount": 10,
+      "totalCount": 10,
+      "status": "HEALTHY",
+      "latencyMs": 22,
+      "lastSync": "2026-12-18T06:43:10Z"
+    },
+    {
+      "id": "us-west-sjc",
+      "name": "San Jose OCI-CAS Edge",
+      "region": "US-West (US)",
+      "endpoint": "https://sjc.mirrors.awesome-os.dev",
+      "syncedCount": 10,
+      "totalCount": 10,
+      "status": "HEALTHY",
+      "latencyMs": 28,
+      "lastSync": "2026-12-18T06:43:45Z"
+    },
+    {
+      "id": "ap-northeast-tyo",
+      "name": "Tokyo OCI-CAS Edge",
+      "region": "AP-Northeast (JP)",
+      "endpoint": "https://tyo.mirrors.awesome-os.dev",
+      "syncedCount": 10,
+      "totalCount": 10,
+      "status": "HEALTHY",
+      "latencyMs": 35,
+      "lastSync": "2026-12-18T06:44:05Z"
+    },
+    {
+      "id": "ap-southeast-sin",
+      "name": "Singapore OCI-CAS Edge",
+      "region": "AP-Southeast (SG)",
+      "endpoint": "https://sin.mirrors.awesome-os.dev",
+      "syncedCount": 10,
+      "totalCount": 10,
+      "status": "HEALTHY",
+      "latencyMs": 31,
+      "lastSync": "2026-12-18T06:44:12Z"
+    }
+  ]
+}
