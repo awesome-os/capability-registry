@@ -475,6 +475,42 @@
       "license": "Apache-2.0",
       "isolation": "section",
       "updated": "2026-12-18T08:40:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-skia",
+      "name": "cap-skia",
+      "version": "0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Shared-component Skia 2D/GPU/Graphite graphics library capability (is_component_build=true)",
+      "repository": "https://github.com/awesome-os/cap-skia",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T11:10:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-dawn",
+      "name": "cap-dawn",
+      "version": "0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Shared-component WebGPU/Dawn & Tint WGSL GPU library capability (BUILD_SHARED_LIBS=ON)",
+      "repository": "https://github.com/awesome-os/cap-dawn",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T11:10:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-chromium-content",
+      "name": "cap-chromium-content",
+      "version": "0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Shared-component Chromium engine linking only //content at the end (consumes cap-skia + cap-dawn, ChromeOS/Ash hooks preserved)",
+      "repository": "https://github.com/awesome-os/cap-chromium-content",
+      "license": "Apache-2.0",
+      "isolation": "native-abi",
+      "updated": "2026-12-18T11:10:00Z"
     }
   ],
   "mirrors": [
