@@ -427,6 +427,46 @@
       "license": "Apache-2.0",
       "isolation": "section",
       "updated": "2026-12-18T08:00:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-oversight",
+      "name": "cap-oversight",
+      "repo": "awesome-os/cap-oversight",
+      "version": "0.0.0-t95b29554.7c3aad85.81462a7a.0",
+      "tier": "awesome-core",
+      "architecture": "x86_64",
+      "description": "Live Awesome-OS org & OCI-CAS oversight dashboard",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "io.github.awesome-os.cap-notebook",
+      "name": "cap-notebook",
+      "repo": "awesome-os/cap-notebook",
+      "version": "0.0.0-t96c57573.ab099717.7b0180ff.0",
+      "tier": "awesome-core",
+      "architecture": "x86_64",
+      "description": "Interactive Markdown + live JS/HTML browser notebook capability",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "io.github.awesome-os.cap-studio-3d",
+      "name": "cap-studio-3d",
+      "repo": "awesome-os/cap-studio-3d",
+      "version": "0.0.0-t5506441d.a7c98b67.7cf22ace.0",
+      "tier": "awesome-core-znver4",
+      "architecture": "znver4",
+      "description": "Procedural Unreal/Blender-style 3D Studio, ECS & modifier stack capability",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "id": "io.github.awesome-os.cap-showcase-games",
+      "name": "cap-showcase-games",
+      "repo": "awesome-os/cap-showcase-games",
+      "version": "0.0.0-t0515e7aa.221f1fbf.ff98ddc1.0",
+      "tier": "awesome-core",
+      "architecture": "x86_64",
+      "description": "Three.js showcase games (Kraken Barrel 3D, Cozy Village, Sky Drift)",
+      "updatedAt": "2026-12-18"
     }
   ],
   "mirrors": [
