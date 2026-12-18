@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.awesome-os.capability-registry",
   "name": "Awesome-OS Capability Registry",
-  "version": "0.0.0-tfd64f448.d252e317.d14128b5.0",
+  "version": "0.0.0-t127f6109.d252e317.d14128b5.0",
   "license": "Apache-2.0",
   "author": "awesome-os",
   "description": "Awesome-OS Capability Registry search UI, JSON API, and mirror synchronization health dashboard across microarchitecture and embedded tiers.",
@@ -26,7 +26,7 @@
   },
   "prebuilt": "prebuilt/manifest",
   "triplet": {
-    "abi": "fd64f448",
+    "abi": "127f6109",
     "signature": "d252e317",
     "impl": "d14128b5"
   }

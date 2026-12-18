@@ -1,6 +1,6 @@
 {
   "name": "@awesome-os/capability-registry",
-  "version": "0.0.0-tfd64f448.d252e317.d14128b5.0",
+  "version": "0.0.0-t127f6109.d252e317.d14128b5.0",
   "type": "module",
   "description": "Awesome-OS Capability Registry Search UI, JSON API, and Mirror Health Dashboard",
   "exports": {
