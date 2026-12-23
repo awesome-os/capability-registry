@@ -25,8 +25,8 @@ const indexHtml = `<!doctype html>
 <title>Awesome-OS Capability Registry Search</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #0f172a; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; padding: 28px; }
-  .wrap { max-width: 1180px; margin: 0 auto; }
+  body { background: #0f172a; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; }
+  .wrap { max-width: 1236px; margin: 0 auto; padding: 28px; }
   .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
   h1 { font-size: 22px; color: #38bdf8; }
   .sub { color: #94a3b8; font-size: 13px; margin-top: 3px; }
@@ -45,6 +45,7 @@ const indexHtml = `<!doctype html>
 </style>
 </head>
 <body>
+<awesome-os-nav active="engineering" src="https://awesome-os.github.io/nav.json"></awesome-os-nav>
 <div class="wrap">
   <div class="hdr">
     <div>
@@ -111,6 +112,7 @@ document.getElementById('tier').onchange = render;
 document.getElementById('arch').onchange = render;
 document.getElementById('reset').onclick = () => { document.getElementById('q').value = ''; document.getElementById('tier').value = ''; document.getElementById('arch').value = ''; render(); };
 </script>
+<script src="https://awesome-os.github.io/nav.js" defer></script>
 </body>
 </html>`;
 
@@ -122,8 +124,8 @@ const mirrorsHtml = `<!doctype html>
 <title>Awesome-OS Capability Mirrors</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #0f172a; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; padding: 28px; }
-  .wrap { max-width: 1100px; margin: 0 auto; }
+  body { background: #0f172a; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; }
+  .wrap { max-width: 1156px; margin: 0 auto; padding: 28px; }
   .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
   h1 { font-size: 22px; color: #38bdf8; }
   a { color: #38bdf8; text-decoration: none; font-weight: 700; }
@@ -134,6 +136,7 @@ const mirrorsHtml = `<!doctype html>
 </style>
 </head>
 <body>
+<awesome-os-nav active="engineering" src="https://awesome-os.github.io/nav.json"></awesome-os-nav>
 <div class="wrap">
   <div class="hdr">
     <h1>Awesome-OS Capability Mirrors</h1>
@@ -157,6 +160,7 @@ fetch('./capabilities-index.json').then((r) => r.json()).then((d) => {
   }).join('');
 });
 </script>
+<script src="https://awesome-os.github.io/nav.js" defer></script>
 </body>
 </html>`;
 
