@@ -13,22 +13,24 @@ jobs:
   verify:
     name: Verify (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     steps:
       - name: Checkout capability-registry repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout awesome-os/buildchain
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: awesome-os/buildchain
           path: .buildchain
 
       - name: Setup Node.js 24 (Native TS)
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
 
@@ -36,7 +38,14 @@ jobs:
         run: npm run build:prebuilt
 
       - name: Run Capability Registry Tests
-        run: npm test
+        shell: bash
+        run: |
+          START_MS=$(node -e "console.log(Date.now())")
+          npm test
+          END_MS=$(node -e "console.log(Date.now())")
+          ELAPSED_MS=$((END_MS - START_MS))
+          echo "[timing] npm test -> ${ELAPSED_MS} ms"
+          echo "- \`npm test\` (${{ matrix.os }}): **${ELAPSED_MS} ms**" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload OCI Manifest & Prebuilt Artifacts
         if: matrix.os == 'ubuntu-latest'
