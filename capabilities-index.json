@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:00:00Z",
+  "generatedAt": "2026-12-25T11:09:00Z",
   "tiers": [
     "awesome-core",
     "awesome-core-v3",
@@ -143,26 +143,26 @@
     {
       "id": "io.github.awesome-os.capability-registry",
       "name": "capability-registry",
-      "version": "0.0.0-tfd64f448.d252e317.d14128b5.0",
+      "version": "0.0.0-t0ec0c7a2.d252e317.d14128b5.0",
       "tier": "awesome-core",
       "arch": "x86_64",
       "description": "Awesome-OS Capability Registry search UI, JSON API, and mirror synchronization health service.",
       "repository": "https://github.com/awesome-os/capability-registry",
       "license": "Apache-2.0",
       "isolation": "section",
-      "updated": "2026-12-18T08:00:00Z"
+      "updated": "2026-12-25T11:09:00Z"
     },
     {
       "id": "io.github.awesome-os.capability-registry",
       "name": "capability-registry",
-      "version": "0.0.0-tfd64f448.d252e317.d14128b5.0",
+      "version": "0.0.0-t0ec0c7a2.d252e317.d14128b5.0",
       "tier": "awesome-wasi",
       "arch": "wasm32-wasi",
       "description": "Portable WASI edge build of the Awesome-OS Capability Registry index & search capability.",
       "repository": "https://github.com/awesome-os/capability-registry",
       "license": "Apache-2.0",
       "isolation": "section",
-      "updated": "2026-12-18T08:00:00Z"
+      "updated": "2026-12-25T11:09:00Z"
     },
     {
       "id": "io.github.awesome-os.capability-redirector",
@@ -511,6 +511,102 @@
       "license": "Apache-2.0",
       "isolation": "native-abi",
       "updated": "2026-12-18T11:10:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-desktop",
+      "name": "cap-desktop",
+      "version": "0.0.0-t9c91c69f.b588c6eb.72b8839b.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Zero-dependency Phase 1 Windows 3.11 parity desktop shell (Program Manager, File Manager, Notepad, Terminal, Control Panel, Calculator, Clock) and static interactive HTML5 desktop portal for Awesome-OS.",
+      "repository": "https://github.com/awesome-os/cap-desktop",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-25T11:08:09Z"
+    },
+    {
+      "id": "io.github.awesome-os.edition-desktop",
+      "name": "edition-desktop",
+      "version": "0.0.0-td8692087.88b4612e.0e25daf7.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Clean end-user Awesome-OS Desktop Edition workstation starting with Windows 3.11 parity (cap-wm + cap-desktop) and evolving to Liquid Glass.",
+      "repository": "https://github.com/awesome-os/edition-desktop",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-23T08:25:34Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-wm",
+      "name": "cap-wm",
+      "version": "0.0.0-tabc37910.fe3f58dc.af29b046.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Zero-dependency deterministic window manager protocol and state machine with z-order, hit-testing, floating/tiling layout solver, and JSON state serialization for Awesome-OS.",
+      "repository": "https://github.com/awesome-os/cap-wm",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-23T08:23:42Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-sectium-browser",
+      "name": "cap-sectium-browser",
+      "version": "0.0.0-t776be93c.27ad4658.19f67fea.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Sovereign Sectium Browser capability powered by the Lumi TypeScript shell entrypoint (SectiumVirtualFrameShell), AtlasKV local search, and //content-only Chromium bridge (cap-chromium-content).",
+      "repository": "https://github.com/awesome-os/cap-sectium-browser",
+      "license": "BSD-3-Clause",
+      "isolation": "section",
+      "updated": "2026-12-23T14:19:27Z"
+    },
+    {
+      "id": "io.github.awesome-os.osmium-browser",
+      "name": "osmium-browser",
+      "version": "0.0.0-tfc1198dd.1325e1c8.0b6fff8d.0",
+      "tier": "awesome-core",
+      "arch": "x86_64",
+      "description": "Standalone cross-platform Sectium Lumi Shell browser downloads for Windows, Linux, and macOS (pure C11 launcher + self-contained Lumi shell).",
+      "repository": "https://github.com/awesome-os/osmium-browser",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-20T17:38:07Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-uv-arena",
+      "name": "cap-uv-arena",
+      "version": "0.0.0-t83251743.3d690ff6.517cde99.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Phase 1 pure SharedArrayBuffer out-of-order ring proactor, virtual clock, per-chain linking, C11 stealify_b8g_abi.h, and capability-gated stealify-b8g.node loader interface. Real OS io_uring/IOCP native addon compilation is Phase 2.",
+      "repository": "https://github.com/awesome-os/cap-uv-arena",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-25T10:52:03Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-b8g-wasi-web",
+      "name": "cap-b8g-wasi-web",
+      "version": "0.0.0-tf2cde25e.1d0a2863.bbbe22f2.0",
+      "tier": "awesome-wasi",
+      "arch": "wasm32-wasi",
+      "description": "Pure browser/WebWorker-portable B8G SharedArrayBuffer ring binding (64B header / 64B SQ / 32B CQ, ABI magic 0x31473842) and WASI Preview 1 host with unified /b8g VFS mounting and strict capability gating. Zero node:* imports, zero npm dependencies.",
+      "repository": "https://github.com/awesome-os/cap-b8g-wasi-web",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-25T10:58:00Z"
+    },
+    {
+      "id": "io.github.awesome-os.cap-interactiv-presentation-stream-integration",
+      "name": "cap-interactiv-presentation-stream-integration",
+      "version": "0.0.0-tbb46ca98.8e8188ed.d27a4746.0",
+      "tier": "awesome-core-v3",
+      "arch": "x86_64_v3",
+      "description": "Unified profile-based streaming and presentation capability combining OBS-like sub-units with algebraic cross-platform adapters for YouTube, Twitch, Kick, TikTok, Instagram, and Snap via API, Puppeteer, RTMP, or hybrid transports.",
+      "repository": "https://github.com/awesome-os/cap-interactiv-presentation-stream-integration",
+      "license": "Apache-2.0",
+      "isolation": "section",
+      "updated": "2026-12-24T16:05:40Z"
     }
   ],
   "mirrors": [
